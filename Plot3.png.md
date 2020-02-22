@@ -1,1 +1,1 @@
-![](https://raw.githubusercontent.com/mGalarnyk/datasciencecoursera/master/4_Exploratory_Data_Analysis/project2/plot3.png)
+![](https://raw.githubusercontent.com/mGalarnyk/datasciencecoursera/master/4_Exploratory_Data_Analysis/project1/plot3.png)
